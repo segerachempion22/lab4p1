@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="repository.ATVRepositoryTest" time="0.293" tests="7" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="17"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/home/serega/projects/java-lab/lab4_1/target/test-classes:/home/serega/projects/java-lab/lab4_1/target/classes:/home/serega/.m2/repository/com/h2database/h2/2.3.232/h2-2.3.232.jar:/home/serega/.m2/repository/org/projectlombok/lombok/1.18.48/lombok-1.18.48.jar:/home/serega/.m2/repository/net/datafaker/datafaker/2.4.0/datafaker-2.4.0.jar:/home/serega/.m2/repository/org/yaml/snakeyaml/2.3/snakeyaml-2.3.jar:/home/serega/.m2/repository/com/github/curious-odd-man/rgxgen/2.0/rgxgen-2.0.jar:/home/serega/.m2/repository/com/googlecode/libphonenumber/libphonenumber/8.13.46/libphonenumber-8.13.46.jar:/home/serega/.m2/repository/org/junit/jupiter/junit-jupiter/5.11.4/junit-jupiter-5.11.4.jar:/home/serega/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.11.4/junit-jupiter-api-5.11.4.jar:/home/serega/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/home/serega/.m2/repository/org/junit/platform/junit-platform-commons/1.11.4/junit-platform-commons-1.11.4.jar:/home/serega/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/home/serega/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.11.4/junit-jupiter-params-5.11.4.jar:/home/serega/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.11.4/junit-jupiter-engine-5.11.4.jar:/home/serega/.m2/repository/org/junit/platform/junit-platform-engine/1.11.4/junit-platform-engine-1.11.4.jar:"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="Etc/UTC"/>
+    <property name="os.name" value="Linux"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="sun.boot.library.path" value="/tmp/java-reports/jdk-17.0.21.1+2/lib"/>
+    <property name="sun.java.command" value="/home/serega/projects/java-lab/lab4_1/target/surefire/surefirebooter-20261126053703238_3.jar /home/serega/projects/java-lab/lab4_1/target/surefire 2026-11-26T05-37-03_164-jvmRun1 surefire-20261126053703238_1tmp surefire_0-20261126053703238_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/home/serega/projects/java-lab/lab4_1/target/test-classes:/home/serega/projects/java-lab/lab4_1/target/classes:/home/serega/.m2/repository/com/h2database/h2/2.3.232/h2-2.3.232.jar:/home/serega/.m2/repository/org/projectlombok/lombok/1.18.48/lombok-1.18.48.jar:/home/serega/.m2/repository/net/datafaker/datafaker/2.4.0/datafaker-2.4.0.jar:/home/serega/.m2/repository/org/yaml/snakeyaml/2.3/snakeyaml-2.3.jar:/home/serega/.m2/repository/com/github/curious-odd-man/rgxgen/2.0/rgxgen-2.0.jar:/home/serega/.m2/repository/com/googlecode/libphonenumber/libphonenumber/8.13.46/libphonenumber-8.13.46.jar:/home/serega/.m2/repository/org/junit/jupiter/junit-jupiter/5.11.4/junit-jupiter-5.11.4.jar:/home/serega/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.11.4/junit-jupiter-api-5.11.4.jar:/home/serega/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/home/serega/.m2/repository/org/junit/platform/junit-platform-commons/1.11.4/junit-platform-commons-1.11.4.jar:/home/serega/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/home/serega/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.11.4/junit-jupiter-params-5.11.4.jar:/home/serega/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.11.4/junit-jupiter-engine-5.11.4.jar:/home/serega/.m2/repository/org/junit/platform/junit-platform-engine/1.11.4/junit-platform-engine-1.11.4.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/home/serega"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-11-17"/>
+    <property name="java.home" value="/tmp/java-reports/jdk-17.0.21.1+2"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/home/serega/projects/java-lab/lab4_1"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="/home/serega/projects/java-lab/lab4_1/target/surefire/surefirebooter-20261126053703238_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="17.0.21.1+2"/>
+    <property name="user.name" value="serega"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="7.0.0-43-generic"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-17.0.21.1+2"/>
+    <property name="localRepository" value="/home/serega/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="/tmp"/>
+    <property name="java.version" value="17.0.21.1"/>
+    <property name="user.dir" value="/home/serega/projects/java-lab/lab4_1"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib"/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="17.0.21.1+2"/>
+    <property name="java.specification.maintenance.version" value="1"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="61.0"/>
+  </properties>
+  <testcase name="duplicateDoesNotReplaceOwnerOrBalance" classname="repository.ATVRepositoryTest" time="0.194"/>
+  <testcase name="corporateFleetAndStreamAnalytics" classname="repository.ATVRepositoryTest" time="0.018"/>
+  <testcase name="saveAndLoadTwoOptionsAndPromo" classname="repository.ATVRepositoryTest" time="0.015"/>
+  <testcase name="insufficientFundsAndMissingEmailSendNoReceipt" classname="repository.ATVRepositoryTest" time="0.014"/>
+  <testcase name="failedChildInsertRollsBackWholeRental" classname="repository.ATVRepositoryTest" time="0.008"/>
+  <testcase name="successfulPaymentPersistsAndNotifiesBothContacts" classname="repository.ATVRepositoryTest" time="0.011"/>
+  <testcase name="expiredPromoSurvivesReloadAndBlocksDebit" classname="repository.ATVRepositoryTest" time="0.01"/>
+</testsuite>
